@@ -1,0 +1,7 @@
+odhran,2,11.5
+odhran,2,8.5
+will,3,4.666666666666667
+richard,2,14.0
+david,2,14.0
+conor,3,2.0
+computer,3,11.333333333333334
